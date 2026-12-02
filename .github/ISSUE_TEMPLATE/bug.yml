@@ -1,0 +1,47 @@
+name: Algo deu errado
+description: O Vesperian travou, errou ou não fez o que devia.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! **Não cole chaves de I.A, senhas ou o código de acesso do painel.**
+        Falhas de segurança: veja [SECURITY.md](https://github.com/R0OFy2/vesperian/blob/main/SECURITY.md) antes de abrir uma issue.
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: E o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir
+      placeholder: |
+        1. Modo direto, pedido "..."
+        2. ...
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Vesperian
+      placeholder: "0.1.0"
+  - type: input
+    id: ia
+    attributes:
+      label: I.A e modelo
+      placeholder: "Claude / OpenAI / Ollama ..."
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde o agente rodava
+      options:
+        - VM criada pelo Vesperian
+        - Este computador
+        - Outro computador da rede
+        - Navegador do servidor
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro ou prints
+      description: Trechos do log da tarefa ou capturas de tela (sem dados sensíveis).

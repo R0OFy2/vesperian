@@ -34,4 +34,4 @@ o painel com ele. Cada agente tem o próprio passe, guardado apenas como hash no
 
 ## Encontrou uma falha?
 
-Abra uma issue sem detalhes sensíveis pedindo um contato privado.
+Veja o [SECURITY.md](../SECURITY.md): use o aviso privado de vulnerabilidade do GitHub, sem detalhes em issues públicas.
