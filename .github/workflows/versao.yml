@@ -27,7 +27,7 @@ jobs:
           $versao = "${{ github.ref_name }}".TrimStart("v")
           .\instalador\gerar.ps1 -Versao $versao
       - name: Publicar
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: saida/Vesperian-Setup-*.exe
           generate_release_notes: true
